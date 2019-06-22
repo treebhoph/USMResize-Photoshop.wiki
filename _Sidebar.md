@@ -1,1 +1,1 @@
-menu1
+[Menu1](https://github.com/treebhoph/USMResize-Photoshop/wiki)
